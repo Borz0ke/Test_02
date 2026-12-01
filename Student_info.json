@@ -1,0 +1,26 @@
+{
+  "program": {
+    "name": "Дизайн",
+    "description": "Многопрофильная программа подготовки высококлассных профессионалов по различным направлениям современного дизайна. Продуманная и постоянно обновляющаяся программа обучения позволяет студентам получить фундаментальные знания, актуальные умения и востребованную профессию. Практикоориентированный подход к выполнению учебных проектов под кураторством успешных российских дизайнеров даёт возможность ещё во время учебы получить опыт реальной работы, собрать внушительное портфолио и встроиться в профессиональную среду.",
+    "url": "https://design.hse.ru/ba/program/design"
+  },
+  "student": {
+    "fullName": "Литвинова Екатерина Сергеевна",
+    "photo": "folderJSON/Student_photo.jpg",
+    "email": "ekselitvinova@edu.hse.ru",
+    "kr1Link": "https://ссылка-на-контрольную-1",
+    "kr2Link": "https://ссылка-на-контрольную-2"
+  },
+  "supervisor": {
+    "fullName": "Мещеряков Арсений Владимирович",
+    "photo": "folderJSON/supervisor_photo.jpg",
+    "email": "ameshcheryakov@hse.ru",
+    "profileUrl": "https://www.hse.ru/org/persons/67945971/"
+  },
+  "manager": {
+    "fullName": "Матвиенко Бамба Владимировна",
+    "photo": "folderJSON/manager_photo.jpg",
+    "email": "bmatvienko@hse.ru",
+    "profileUrl": "https://www.hse.ru/org/persons/14279095/"
+  }
+}

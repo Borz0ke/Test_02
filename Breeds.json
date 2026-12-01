@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Русская псовая борзая",
+    "origin": "Россия",
+    "speed": "до 60 км/ч",
+    "image": "folderJSON/Breed_russian_borzoi_image.jpg",
+    "description": "Аристократичная охотничья собака с длинной шелковистой шерстью, известная своей грацией и высокой скоростью на коротких дистанциях.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#russian_borzoi"
+},
+  {
+    "title": "Грейхаунд",
+    "origin": "Великобритания",
+    "speed": "до 72 км/ч",
+    "image": "folderJSON/Breed_grayhound_image.jpg",
+    "description": "Самая быстрая порода собак в мире. Обладает обтекаемым телосложением и невероятной выносливостью в спринте.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#greyhound"
+  },
+  {
+    "title": "Афганская борзая",
+    "origin": "Афганистан",
+    "speed": "до 60 км/ч",
+    "image": "folderJSON/Breed_afgan_hound_image.jpg",
+    "description": "Древняя горная борзая с роскошной длинной шерстью, независимым характером и выдающейся маневренностью.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#afgan_hound"
+  },
+  {
+    "title": "Салюки",
+    "origin": "Ближний Восток",
+    "speed": "до 68 км/ч",
+    "image": "folderJSON/Breed_saluki_image.jpg",
+    "description": "Персидская борзая — одна из древнейших одомашненных пород, способная преследовать добычу на большие расстояния.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#saluki"
+  },
+  {
+    "title": "Ирландский волкодав",
+    "origin": "Ирландия",
+    "speed": "до 50 км/ч",
+    "image": "folderJSON/Breed_scottish_deerhound_image.jpg",
+    "description": "Одна из самых высоких пород собак в мире. Несмотря на внушительные размеры, отличается мягким и добродушным характером.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#scottish_wolfhound"
+  },
+  {
+    "title": "Уиппет",
+    "origin": "Великобритания",
+    "speed": "до 55 км/ч",
+    "image": "folderJSON/Breed_whippet_image.jpg",
+    "description": "Средняя по размеру английская борзая. Дома это спокойный и ласковый компаньон, а на открытом поле — азартный бегун.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#whippet"
+  },
+
+  {
+    "title": "Левретка",
+    "origin": "Италия",
+    "speed": "до 40 км/ч",
+    "image": "folderJSON/Breed_levrette_image.jpg",
+    "description": "Самая маленькая из борзых. Изящная миниатюрная собака-компаньон, сохранившая охотничий азарт больших сородичей.",
+    "link": "images/breeds-folder/Breeds_image_bootstrap.html#levrette"
+  }
+]

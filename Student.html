@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Студент</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body id="top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Информация о студенте</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="breeds.html">Породы</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="care_bootstrap.html">Уход</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery_bootstrap.html">Галерея</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                href="https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B7%D1%8B%D0%B5_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B8"
+                target="_blank"
+                >Википедия</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-bold" href="Student.html"
+                >О студенте</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-4">
+      <div id="program-content"></div>
+
+      <script>
+        fetch("Student_info.json")
+          .then((response) => response.json())
+          .then((data) => {
+            const container = document.getElementById("program-content");
+            container.innerHTML = `
+        <!-- Блок образовательной программы -->
+        <div class="card mb-4 shadow-sm">
+          <div class="card-body">
+            <h2 class="card-title">${data.program.name}</h2>
+            <p class="card-text">${data.program.description}</p>
+            <a href="${data.program.url}" target="_blank" class="btn btn-primary">Сайт образовательной программы</a>
+          </div>
+        </div>
+
+        <!-- Три карточки: Студент, Руководитель, Менеджер -->
+        <div class="row g-4">
+          <!-- Студент -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="${data.student.photo}" class="card-img-top" style="height: 500px; object-fit: cover;" alt="${data.student.fullName}">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-success align-self-start mb-2">Студент</span>
+                <h5 class="card-title">${data.student.fullName}</h5>
+                <p class="card-text">Email: <a href="mailto:${data.student.email}">${data.student.email}</a></p>
+                <div class="mt-auto d-grid gap-2">
+                  <a href="${data.student.kr1Link}" target="_blank" class="btn btn-outline-dark btn-sm">Контрольная работа 1</a>
+                  <a href="${data.student.kr2Link}" target="_blank" class="btn btn-outline-dark btn-sm">Контрольная работа 2</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Руководитель ОП -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="${data.supervisor.photo}" class="card-img-top" style="height: 500px; object-fit: cover;" alt="${data.supervisor.fullName}">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-secondary align-self-start mb-2">Руководитель программы</span>
+                <h5 class="card-title">${data.supervisor.fullName}</h5>
+                <p class="card-text">Email: <a href="mailto:${data.supervisor.email}">${data.supervisor.email}</a></p>
+                <a href="${data.supervisor.profileUrl}" target="_blank" class="btn btn-outline-primary btn-sm mt-auto">Страница преподавателя</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Менеджер ОП -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="${data.manager.photo}" class="card-img-top" style="height: 500px; object-fit: cover;" alt="${data.manager.fullName}">
+              <div class="card-body d-flex flex-column">
+                <span class="badge bg-secondary align-self-start mb-2">Менеджер программы</span>
+                <h5 class="card-title">${data.manager.fullName}</h5>
+                <p class="card-text">Email: <a href="mailto:${data.manager.email}">${data.manager.email}</a></p>
+                <a href="${data.manager.profileUrl}" target="_blank" class="btn btn-outline-primary btn-sm mt-auto">Страница сотрудника</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+          });
+      </script>
+    </main>
+  </body>
+</html>
